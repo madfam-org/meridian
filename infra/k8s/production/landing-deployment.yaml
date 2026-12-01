@@ -46,7 +46,7 @@ spec:
           # Note the nested path: this image is `madfam-org/meridian/landing`,
           # while the other three are flat `madfam-org/meridian-<part>`. The
           # split is explained in kustomization.yaml.
-          image: ghcr.io/madfam-org/meridian/landing@sha256:19794b1047f40b3ab8a5407c5ff35a89ffb921125831202d31ff0809f7a8147a
+          image: ghcr.io/madfam-org/meridian/landing@sha256:bd6fcfd1be671939845321f3c26d375d929a56b652824ab5691d0e093759c394
           ports:
             - name: http
               containerPort: 3000
