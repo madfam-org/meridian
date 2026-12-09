@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "product": "meridian",
+  "service": "meridian",
+  "owner": "meridian",
+  "coverage": "partial",
+  "source_revision": "4b3d0759012ca7bb1e95c1885241e3bac455d44c",
+  "observed_at": "2026-12-09T13:15:06+00:00",
+  "capabilities": [
+    {
+      "id": "pathways",
+      "label": "Consultar vías migratorias",
+      "job": "Examinar las vías documentadas y sus fuentes.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/pathways/page.tsx",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/pathways",
+          "action": "read",
+          "access": "anonymous",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/pathways/page.tsx"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "schengen",
+      "label": "Calcular días de estancia",
+      "job": "Calcular una ventana de estancia a partir de fechas de viaje.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/tools/schengen",
+          "action": "read",
+          "access": "anonymous",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "mrz",
+      "label": "Comprobar una transcripción MRZ",
+      "job": "Revisar la coherencia aritmética de los dígitos de control y las fechas transcritas.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/mrz/page.tsx",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/tools/mrz",
+          "action": "read",
+          "access": "anonymous",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/mrz/page.tsx"
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "matters",
+      "label": "Consultar expedientes",
+      "job": "Abrir los expedientes del espacio de trabajo y revisar su detalle.",
+      "audience": "product_users",
+      "lifecycle": "implemented",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/matters/page.tsx",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/matters",
+          "action": "read",
+          "access": "authorized_workspace",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/matters/page.tsx"
+        }
+      ],
+      "offers": []
+    }
+  ]
+}
