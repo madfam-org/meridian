@@ -57,7 +57,7 @@ spec:
           # blocker — so a `:main` tag here fails the gate even when the
           # rendered output would have been correct. The two must be kept in
           # step; CI writes both in the same commit.
-          image: ghcr.io/madfam-org/meridian-api@sha256:2061252e355ed640f360ff9caf75772d2bb45c712073510b14b5c8584ebb7e1f
+          image: ghcr.io/madfam-org/meridian-api@sha256:058e66e29ae0def12187a8a2d94694d0f6d48f31428f532d9609e0310e6a11d2
           ports:
             - name: http
               containerPort: 8000

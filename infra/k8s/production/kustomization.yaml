@@ -47,15 +47,15 @@ resources:
 # anywhere else means the first CI run moves it, and that reordering commit
 # lands on top of the digest change it was supposed to be.
 images:
-- digest: sha256:32aa9dc1b4a68b76b88da784abd54a07e83baf8cc2f92778995ea39bdb4e7dd2
+- digest: sha256:3cf4afe6ee435f9e0767bc1d68410d146f324c2bea1fdc6574d9b08652b39ed2
   name: ghcr.io/madfam-org/meridian-admin
   newName: ghcr.io/madfam-org/meridian-admin
-- digest: sha256:2061252e355ed640f360ff9caf75772d2bb45c712073510b14b5c8584ebb7e1f
+- digest: sha256:058e66e29ae0def12187a8a2d94694d0f6d48f31428f532d9609e0310e6a11d2
   name: ghcr.io/madfam-org/meridian-api
   newName: ghcr.io/madfam-org/meridian-api
-- digest: sha256:9bbe712bfb375d29e96bfdf3fa133e151190142894f6038bf7efb26fbe8f62cd
+- digest: sha256:c62b61538da27d6a82e0f061e212ca31ea7f838c045b03450d9193c6277d1da5
   name: ghcr.io/madfam-org/meridian-web
   newName: ghcr.io/madfam-org/meridian-web
-- digest: sha256:bd6fcfd1be671939845321f3c26d375d929a56b652824ab5691d0e093759c394
+- digest: sha256:110bafc683f5760594e6383307bf4d1d5c4d242ec13f653646c61991c4a1988a
   name: ghcr.io/madfam-org/meridian/landing
   newName: ghcr.io/madfam-org/meridian/landing
