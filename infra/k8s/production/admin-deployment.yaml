@@ -34,7 +34,7 @@ spec:
           # Immutable digest, rewritten in place by the `Pin image digests` step
           # of .github/workflows/build-deploy.yml. See api-deployment.yaml for
           # why the digest is written here and not only in kustomization.yaml.
-          image: ghcr.io/madfam-org/meridian-admin@sha256:3cf4afe6ee435f9e0767bc1d68410d146f324c2bea1fdc6574d9b08652b39ed2
+          image: ghcr.io/madfam-org/meridian-admin@sha256:20b307c342d5a5a319e4bf06dbcb89038c3d285932c4e21e1883d73d66882124
           ports:
             - name: http
               containerPort: 3000
