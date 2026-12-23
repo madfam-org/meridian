@@ -191,8 +191,13 @@ spec:
     - name: MERIDIAN_ADMIN_ORIGIN
       value: "https://meridian-admin.madfam.io"
 
+  # The `meridian` document lists this project's status entries.
+  # Without this block Enclii would add one per hostname below.
+  status:
+    entries: []
   domains:
-    - domain: meridian-api.madfam.io
+    - name: meridian-api.madfam.io
+      port: 80
       tls: true
       tlsIssuer: cloudflare
 
@@ -255,8 +260,13 @@ spec:
   # since Next inlines NEXT_PUBLIC_* at build time and a runtime-only copy would
   # not reach the client bundle.
 
+  # The `meridian` document lists this project's status entries.
+  # Without this block Enclii would add one per hostname below.
+  status:
+    entries: []
   domains:
-    - domain: meridian-app.madfam.io
+    - name: meridian-app.madfam.io
+      port: 80
       tls: true
       tlsIssuer: cloudflare
 
@@ -318,8 +328,13 @@ spec:
   # where a reviewer can see the constant. This surface calls nothing and signs
   # nobody in, which is what makes it safe to serve to anyone.
 
+  # The `meridian` document lists this project's status entries.
+  # Without this block Enclii would add one per hostname below.
+  status:
+    entries: []
   domains:
-    - domain: meridian.madfam.io
+    - name: meridian.madfam.io
+      port: 80
       tls: true
       tlsIssuer: cloudflare
 
@@ -375,8 +390,13 @@ spec:
   # no NEXT_PUBLIC_* variable, so declaring three of them described an API and
   # identity wiring it does not have.
 
+  # The `meridian` document lists this project's status entries.
+  # Without this block Enclii would add one per hostname below.
+  status:
+    entries: []
   domains:
-    - domain: meridian-admin.madfam.io
+    - name: meridian-admin.madfam.io
+      port: 80
       tls: true
       tlsIssuer: cloudflare
 
