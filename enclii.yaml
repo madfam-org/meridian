@@ -45,12 +45,6 @@ spec:
         group: Meridian
         family: MADFAM Platform
         description: Applicant portal — a migrant's view of their own matter
-      - name: Meridian API
-        url: https://meridian-api.madfam.io/health
-        href: https://meridian-api.madfam.io
-        group: Meridian
-        family: MADFAM Platform
-        description: Presence, documents, pathways, and the advice-boundary gate
       - name: Meridian Admin
         url: https://meridian-admin.madfam.io
         href: https://meridian-admin.madfam.io
@@ -191,10 +185,13 @@ spec:
     - name: MERIDIAN_ADMIN_ORIGIN
       value: "https://meridian-admin.madfam.io"
 
-  # The `meridian` document lists this project's status entries.
-  # Without this block Enclii would add one per hostname below.
+  # Off the public status page until the API launches. It runs no replicas while
+  # its database does not exist (infra/k8s/production/api-deployment.yaml), so the
+  # page reported an outage of something that has never served. `enabled: false`
+  # also takes the existing row off, which deleting the entry alone does not. On
+  # launch, set this to true and write the entry here.
   status:
-    entries: []
+    enabled: false
   domains:
     - name: meridian-api.madfam.io
       port: 80
