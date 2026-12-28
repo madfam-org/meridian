@@ -4,8 +4,8 @@
   "service": "meridian",
   "owner": "meridian",
   "coverage": "partial",
-  "source_revision": "4b3d0759012ca7bb1e95c1885241e3bac455d44c",
-  "observed_at": "2026-12-09T13:15:06+00:00",
+  "source_revision": "6fd0763b79199c705423d0f2acad8068eb0c4a49",
+  "observed_at": "2026-12-28T08:11:44+00:00",
   "capabilities": [
     {
       "id": "pathways",
@@ -13,7 +13,7 @@
       "job": "Examinar las vías documentadas y sus fuentes.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/pathways/page.tsx",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/pathways/page.tsx#L69-L76",
       "surfaces": [
         {
           "kind": "browser",
@@ -21,7 +21,8 @@
           "action": "read",
           "access": "anonymous",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/pathways/page.tsx"
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/pathways/page.tsx#L81-L99",
+          "first_action": "Filtre el catálogo por jurisdicción o tipo de vía. Revise las fuentes, sus fechas y el estado de revisión antes de interpretar el resultado."
         }
       ],
       "offers": []
@@ -32,7 +33,7 @@
       "job": "Calcular una ventana de estancia a partir de fechas de viaje.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx#L1-L13",
       "surfaces": [
         {
           "kind": "browser",
@@ -40,7 +41,8 @@
           "action": "read",
           "access": "anonymous",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx"
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/tools/schengen/page.tsx#L96-L106",
+          "first_action": "Use fechas ficticias en el navegador y revise el cómputo de días y sus límites. El resultado no autoriza un viaje."
         }
       ],
       "offers": []
@@ -51,7 +53,7 @@
       "job": "Revisar la coherencia aritmética de los dígitos de control y las fechas transcritas.",
       "audience": "product_users",
       "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/mrz/page.tsx",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/lib/tools/mrz.ts#L380-L397",
       "surfaces": [
         {
           "kind": "browser",
@@ -59,7 +61,8 @@
           "action": "read",
           "access": "anonymous",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/tools/mrz/page.tsx"
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/tools/mrz/page.tsx#L79",
+          "first_action": "Use una transcripción ficticia para comprobar los dígitos en el navegador. El cálculo no acredita la autenticidad de un documento."
         }
       ],
       "offers": []
@@ -67,10 +70,10 @@
     {
       "id": "matters",
       "label": "Consultar expedientes",
-      "job": "Abrir los expedientes del espacio de trabajo y revisar su detalle.",
+      "job": "Revisar el objetivo, la fase y las tareas de un expediente de ejemplo con datos ficticios.",
       "audience": "product_users",
-      "lifecycle": "implemented",
-      "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/matters/page.tsx",
+      "lifecycle": "demo",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/components/WorkedExample.tsx#L8-L20",
       "surfaces": [
         {
           "kind": "browser",
@@ -78,7 +81,50 @@
           "action": "read",
           "access": "authorized_workspace",
           "observed": "source_reviewed",
-          "evidence_url": "https://github.com/madfam-org/meridian/blob/4b3d0759012ca7bb1e95c1885241e3bac455d44c/apps/web/app/%5Blocale%5D/matters/page.tsx"
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/matters/page.tsx#L46-L59",
+          "first_action": "Compruebe el aviso de ejemplo resuelto y abra Resumen y tareas en un expediente de muestra.",
+          "setup": "La vista utiliza ejemplos ficticios con fecha de referencia fija. No muestra expedientes personales ni admite documentos."
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "pathway-example",
+      "label": "Examinar un ejemplo frente a los criterios de una vía",
+      "job": "Revisar los criterios citados y, cuando exista un ejemplo, observar la comparación con datos ficticios. La herramienta no recomienda vías ni resuelve solicitudes.",
+      "audience": "product_users",
+      "lifecycle": "demo",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/pathways/%5Bid%5D/page.tsx#L371-L388",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/pathways/{id}",
+          "action": "read",
+          "access": "anonymous",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/pathways/%5Bid%5D/page.tsx#L220-L232",
+          "first_action": "Abra una vía del catálogo y lea el aviso de revisión. Consulte los criterios y la evaluación del ejemplo si está disponible."
+        }
+      ],
+      "offers": []
+    },
+    {
+      "id": "presence-example",
+      "label": "Revisar el cómputo de días de un ejemplo",
+      "job": "Comparar los periodos del registro ficticio con el cómputo de presencia. El ejemplo trata los huecos del registro como ausencias.",
+      "audience": "product_users",
+      "lifecycle": "demo",
+      "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/matters/%5Bid%5D/presence/page.tsx#L116-L129",
+      "surfaces": [
+        {
+          "kind": "browser",
+          "entry": "https://meridian-app.madfam.io/es/matters/{id}/presence",
+          "action": "read",
+          "access": "authorized_workspace",
+          "observed": "source_reviewed",
+          "evidence_url": "https://github.com/madfam-org/meridian/blob/6fd0763b79199c705423d0f2acad8068eb0c4a49/apps/web/app/%5Blocale%5D/matters/page.tsx#L104-L113",
+          "first_action": "En un expediente de ejemplo, abra Cómputo de días y compruebe la fecha de referencia antes de revisar los periodos.",
+          "setup": "La vista utiliza ejemplos ficticios con fecha de referencia fija. No muestra expedientes personales ni admite documentos."
         }
       ],
       "offers": []
